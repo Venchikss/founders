@@ -1,0 +1,147 @@
+ /* ── RESPONSIVE ── */
+ @media (max-width: 1280px) {
+   .hero {
+     max-width: 960px;
+     padding: 52px 60px 20px;
+   }
+
+   .hero h1 {
+     font-size: 64px;
+   }
+
+   .grid {
+     max-width: 960px;
+
+   }
+
+   footer {
+     padding: 0 60px 36px;
+   }
+
+   .footer-contact,
+   .footer-links,
+   .footer-copy {
+     max-width: 960px;
+     margin: 0 auto;
+   }
+
+   .footer-contact p {
+     font-size: 26px;
+   }
+
+ }
+
+ @media (max-width: 768px) {
+   .hero {
+     max-width: 100%;
+     padding: 34px 32px 16px;
+   }
+
+   .hero h1 {
+     font-size: 46px;
+   }
+
+   .hero-desc {
+     font-size: 27px;
+   }
+
+   .grid {
+     max-width: 100%;
+     padding: 0 32px;
+     grid-template-columns: repeat(2, 1fr);
+     gap: 40px 20px;
+     margin: 40px auto 48px;
+   }
+
+   .card-title {
+     font-size: 20px;
+   }
+
+   footer {
+     padding: 0 20px 24px;
+   }
+
+   .footer-contact {
+     max-width: 100%;
+     padding: 36px 0 32px;
+     margin: 0;
+   }
+
+
+   .footer-links {
+     max-width: 100%;
+     grid-template-columns: 1fr 1fr;
+     gap: 40px 40px;
+     margin: 0;
+   }
+
+
+   .footer-copy {
+     max-width: 100%;
+     margin: 0;
+   }
+
+   .footer-contact p {
+     font-size: 20px;
+   }
+
+ }
+
+ @media (max-width: 480px) {
+   nav {
+     gap: 20px;
+   }
+
+   .hero {
+     padding: 24px 20px 12px;
+   }
+
+   .hero h1 {
+     font-size: 30px;
+     margin-bottom: 20px;
+   }
+
+   .hero-desc {
+     font-size: 20px;
+   }
+
+   .grid {
+     max-width: 100%;
+     padding: 0 20px;
+     margin: 32px auto 32px;
+     grid-template-columns: 1fr;
+     gap: 20px;
+   }
+
+   .card-title {
+     font-size: 18px;
+   }
+
+   footer {
+     padding: 0 20px 20px;
+   }
+
+   .footer-contact {
+    max-width: 100%;
+    margin: 0;
+    padding: 28px 0 24px;
+  }
+  .footer-contact p {
+    font-size: 18px; 
+  }
+
+ 
+  .footer-links {
+    max-width: 100%;
+    margin: 0 0 28px;
+    grid-template-columns: 1fr; 
+    gap: 24px;
+  }
+
+  .footer-copy {
+    max-width: 100%;
+    margin: 0;
+    font-size: 11px;
+  }
+
+ }
